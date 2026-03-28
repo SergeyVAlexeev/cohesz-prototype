@@ -1,0 +1,70 @@
+.heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.section {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.sectionTitle {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.section p {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  margin-bottom: 0.75rem;
+}
+
+.section p:last-child {
+  margin-bottom: 0;
+}
+
+.list {
+  list-style: none;
+}
+
+.list li {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.7;
+  padding: 0.5rem 0;
+  padding-left: 1rem;
+  border-bottom: 1px solid var(--color-border-light);
+  position: relative;
+}
+
+.list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.875rem;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--color-text-light);
+}
+
+.list li:last-child {
+  border-bottom: none;
+}
+
+.disclaimer {
+  border-color: var(--color-pending);
+  border-width: 1px 1px 1px 3px;
+}
+
+.protoNote {
+  font-style: italic;
+  font-size: 0.8125rem !important;
+  color: var(--color-text-light) !important;
+}
